@@ -81,19 +81,21 @@ A desktop application designed for local file and folder encryption.
 
 ## 04 / GITHUB ACTIVITY
 
+
+## 04 / GITHUB ACTIVITY
+
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pasha-udin&show_icons=true&bg_color=111111&title_color=FFD500&text_color=FFFFFF&icon_color=FFD500&border_color=333333"/>
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pasha-udin&theme=github_dark"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pasha-udin&layout=compact&bg_color=111111&title_color=FFD500&text_color=FFFFFF&border_color=333333"/>
+<img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pasha-udin&theme=github_dark"/>
 
-<br>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pasha-udin&bg_color=111111&color=FFD500&line=FFD500&point=FFFFFF&area=true&hide_border=true"/>
+<img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pasha-udin&theme=github_dark"/>
 
 </div>
 
 ---
+
 
 ## 05 / CURRENT FOCUS
 
