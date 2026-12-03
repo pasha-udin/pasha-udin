@@ -79,8 +79,6 @@ A desktop application designed for local file and folder encryption.
 
 ---
 
-## 04 / GITHUB ACTIVITY
-
 
 ## 04 / GITHUB ACTIVITY
 
